@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Trabajo.Administrador"
+             Title="Administrador"
+               BackgroundColor="White">
+    <Grid>
+        <!-- Fondo con esquinas redondeadas y margen -->
+        <Border
+         StrokeThickness="3"
+         Stroke="#0C6ACC"
+         StrokeShape="RoundRectangle 30"
+         Margin="20"
+         Background="White"
+         VerticalOptions="Fill"
+         HorizontalOptions="Fill"/>
+        <VerticalStackLayout
+             Padding="30"
+             Spacing="30"
+             VerticalOptions="Fill"
+             HorizontalOptions="Fill">
+
+            <!-- Label superior centrado -->
+            <Border Grid.Row="0"
+                 Background="Transparent"
+                 StrokeThickness="0"
+                 Padding="6"
+                 StrokeShape="RoundRectangle 16">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <!-- Icono arriba a la izquierda -->
+
+                    <!-- Botón con imagen que abarca todo el botón en la esquina superior izquierda -->
+                    <Button  
+                         Grid.Column="0"
+  BackgroundColor="Transparent"
+  HeightRequest="10"
+  WidthRequest="90"
+  CornerRadius="90"
+  HorizontalOptions="Center"
+  VerticalOptions="Center"
+  
+                       Clicked="BtnFlecha2"
+                       ImageSource="flecha.png" />
+
+                    <!-- Texto centrado arriba -->
+                    <Label Grid.Column="1"
+                        Text="Admin"
+                        FontSize="29"
+                           FontAttributes="Bold"
+HorizontalOptions="Center"
+VerticalOptions="Center"
+    Margin="0,0,30,0" 
+TextColor="#FFA500"/>
+                </Grid>
+            </Border>
+
+            <!-- Label redondeado con imagen -->
+            <Border
+                   HeightRequest="190"
+  WidthRequest="120"
+  StrokeThickness="0"
+  StrokeShape="RoundRectangle 60"
+  HorizontalOptions="Center"
+  VerticalOptions="Start"
+  Background="Transparent"
+                 Margin="0,0,0,0">
+                <Image
+      Source="logotipo.png"
+      Aspect="AspectFill"
+      HeightRequest="190"
+      WidthRequest="130"/>
+            </Border>
+            <!-- Label rectangular con esquinas redondeadas -->
+
+
+            <!-- Espacio -->
+            <!-- Usuario -->
+            <Label
+                 Text="Usuario"
+                 FontSize="18"
+                 FontAttributes="Bold"
+                 HorizontalOptions="Start"
+                 Margin="0,0,5,0"
+                 TextColor="#222" />
+
+            <!-- Cuadro de texto usuario con imagen redondeada a la izquierda -->
+            <Border
+                 StrokeThickness="1"
+                 Stroke="#B0C4DE"
+                 StrokeShape="RoundRectangle 20"
+                 Background="White"
+                 Padding="10,0"
+                 HeightRequest="50"
+                 WidthRequest="310"
+                 HorizontalOptions="Center"
+                 Margin="0,0,0,0">
+                <!-- Elimina el margen superior -->
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="50"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Border
+                         Grid.Column="0"
+                         HeightRequest="40"
+                         WidthRequest="40"
+                         StrokeThickness="0"
+                         StrokeShape="RoundRectangle 20"
+                         Background="Black"
+                         VerticalOptions="Center"
+                         HorizontalOptions="Center">
+                        <Image
+                             Source="imagenpersona.png"
+                             Aspect="AspectFill"
+                             HeightRequest="40"
+                             WidthRequest="40" />
+                    </Border>
+                    <Entry
+                         Grid.Column="1"
+                         Placeholder="Ingresa tu usuario"
+                         FontSize="16"
+                         BackgroundColor="Transparent"
+                         VerticalOptions="Center"
+                         Margin="10,0,0,0"
+                         TextColor="Black"/>
+                </Grid>
+            </Border>
+
+            <!-- Contraseña -->
+            <Label
+                 Text="Contraseña"
+                 FontSize="18"
+                 FontAttributes="Bold"
+                 HorizontalOptions="Fill"
+                 Margin="0,0,0,0"
+                 TextColor="#222" />
+
+            <!-- Cuadro de texto contraseña con iconos a la izquierda y derecha -->
+            <Border
+                 StrokeThickness="1"
+                 Stroke="#B0C4DE"
+                 StrokeShape="RoundRectangle 20"
+                 Background="White"
+                 Padding="10,0"
+                 HeightRequest="50"
+                 WidthRequest="310"
+                 HorizontalOptions="Center"
+                 Margin="0,0,0,0">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="50"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="50"/>
+                    </Grid.ColumnDefinitions>
+                    <Border
+                         Grid.Column="0"
+                         HeightRequest="40"
+                         WidthRequest="40"
+                         StrokeThickness="0"
+                         StrokeShape="RoundRectangle 20"
+                         Background="#E0E0E0"
+                         VerticalOptions="Center"
+                         HorizontalOptions="Center">
+                        <Image
+                             Source="candado.png"
+                             Aspect="AspectFill"
+                             HeightRequest="40"
+                             WidthRequest="40" />
+                    </Border>
+                    <Entry
+                         Grid.Column="1"
+                         Placeholder="Ingresa tu contraseña"
+                         FontSize="16"
+                         IsPassword="True"
+                         BackgroundColor="White"
+                         VerticalOptions="Center"
+                         Margin="10,0,10,0"
+                         TextColor="Black"/>
+                    <Border
+                         Grid.Column="2"
+                         HeightRequest="40"
+                         WidthRequest="40"
+                         StrokeThickness="0"
+                         StrokeShape="RoundRectangle 20"
+                         Background="#E0E0E0"
+                         VerticalOptions="Center"
+                         HorizontalOptions="Center">
+                        <Image
+                             Source="esconder.png"
+                             Aspect="AspectFill"
+                             HeightRequest="40"
+                             WidthRequest="40" />
+                    </Border>
+                </Grid>
+            </Border>
+
+            <!-- Botón acceder debajo y separado -->
+            <Button
+                 Text="Acceder"
+                 BackgroundColor="#7ED957"
+                 TextColor="White"
+                 FontAttributes="Bold"
+                 CornerRadius="15"
+                 HeightRequest="50"
+                 WidthRequest="260"
+                 HorizontalOptions="Center"
+                 Margin="0,20,0,0" 
+                  Clicked="BtnEntar" />
+        </VerticalStackLayout>
+
+        <!-- Botón con imagen en la esquina superior izquierda -->
+        <ImageButton
+             Source="user_icon.png"
+             BackgroundColor="Transparent"
+             HeightRequest="36"
+             WidthRequest="36"
+             HorizontalOptions="Start"
+             VerticalOptions="Start"
+             Margin="35,35,0,0" />
+    </Grid>
+</ContentPage>

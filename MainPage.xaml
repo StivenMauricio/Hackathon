@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Trabajo.MainPage"
+                BackgroundColor="White">
+
+
+    <Grid>
+        <!-- Fondo con esquinas redondeadas y barra de carga en la parte inferior -->
+        <Border
+         StrokeThickness="3"
+         Stroke="#0C6ACC"
+         StrokeShape="RoundRectangle 20"
+         Margin="20"
+         Background="White"
+         VerticalOptions="Fill"
+         HorizontalOptions="Fill">
+            <Grid>
+                <!-- Contenido principal -->
+                <VerticalStackLayout
+           Padding="15"
+           Spacing="15"
+           VerticalOptions="Center">
+                    <!-- Imagen redonda centrada -->
+                    <Border
+               HeightRequest="190"
+               WidthRequest="170"
+               StrokeThickness="0"
+               StrokeShape="RoundRectangle 70"
+               HorizontalOptions="Center"
+               VerticalOptions="Start"
+               Background="White">
+                        <Image
+                   Source="logotipo.png"
+                   Aspect="AspectFill"
+                   HeightRequest="210"
+                   WidthRequest="250"/>
+                    </Border>
+
+                    <!-- Título principal -->
+                    <Label
+               Text="LingoKids"
+               FontSize="34"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="Black" 
+               Margin="0,0,0,10" />
+
+                    <!-- Border con los labels -->
+                    <Border
+               StrokeThickness="1"
+               Stroke="#C26FF2"
+               StrokeShape="RoundRectangle 20"
+               Padding="40,9"
+               Background="#F0F4FF"
+               HorizontalOptions="Center"
+                     VerticalOptions = "Center">
+
+
+                        <VerticalStackLayout Spacing="5">
+                            <Label
+                       Text="Bienvenido a tu aventura"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="#C26FF2" />
+                            <Label
+                       Text="Aprende Jugando"
+                       FontSize="14"
+                       HorizontalOptions="Center"
+                       TextColor="#C26FF2" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <!-- Botón "Empezar" centrado y con el mismo ancho que el Border -->
+                    <Button
+               Text="Empezar"
+               FontSize="18"
+               BackgroundColor="#35DBA6"
+               TextColor="White"
+               FontAttributes="Bold"
+               CornerRadius="15"
+               HeightRequest="60"
+               WidthRequest="290"
+             
+               HorizontalOptions="Center"
+               Margin="0,50,0,0" 
+             Clicked="BtnEmpezar"/>
+
+                    <!-- Barra de carga más ancha y con x:Name para controlarla desde el código -->
+                    <ProgressBar
+               x:Name="BarraCarga"
+               Progress="0"
+               HeightRequest="50"
+               WidthRequest="220"
+               BackgroundColor="Transparent"
+               ProgressColor="#7ED957"
+               HorizontalOptions="Center"
+               VerticalOptions="End"
+               Margin="0,50,0,90" />
+                </VerticalStackLayout>
+            </Grid>
+        </Border>
+    </Grid>
+</ContentPage>

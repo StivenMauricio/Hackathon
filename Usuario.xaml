@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Trabajo.Usuario"
+             Title="Usuario"
+              BackgroundColor="White">
+    
+    <Grid>
+        <Border
+StrokeThickness="3"
+Stroke="#0C6ACC"
+StrokeShape="RoundRectangle 20"
+Margin="20"
+Background="White"
+VerticalOptions="Fill"
+HorizontalOptions="Fill">
+            <!-- Grid principal con contenido -->
+            <Grid Padding="10" 
+              RowSpacing="10" 
+              BackgroundColor="White"
+              VerticalOptions="Fill" 
+              HorizontalOptions="Fill">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Encabezado: fondo + icono izquierda + texto centrado arriba -->
+                <Border Grid.Row="0"
+                 Background="Transparent"
+                 StrokeThickness="0"
+                 Padding="6"
+                 StrokeShape="RoundRectangle 16">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="20"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <!-- Icono arriba a la izquierda -->
+
+                        <!-- Botón con imagen que abarca todo el botón en la esquina superior izquierda -->
+                        <Button  
+                       Grid.Column="0"
+                       BackgroundColor="Transparent"
+                       HeightRequest="10"
+                       WidthRequest="90"
+                       CornerRadius="90"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Clicked="BtnFlecha"
+                       ImageSource="flecha.png" />
+
+                        <!-- Texto centrado arriba -->
+                        <Label Grid.Column="1"
+                        Text="Unete"
+                        FontSize="29"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center"
+                            Margin="0,0,30,0" 
+                        TextColor="#CB6BE3"/>
+                    </Grid>
+                </Border>
+
+                <!-- Sección Estudiante -->
+                <Border Grid.Row="1"
+                 Background="#A0DEA0"
+                 Stroke="#B0C4DE"
+                 StrokeThickness="1"
+                 StrokeShape="RoundRectangle 20"
+                 Padding="20">
+                    <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+                        <!-- Imagen redondeada centrada arriba -->
+                        <Border HeightRequest="70"
+                         WidthRequest="70"
+                         StrokeThickness="0"
+                         StrokeShape="RoundRectangle 40"
+                         Background="#EAEAEA"
+                         HorizontalOptions="Center">
+                            <Image Source="imagenpersona.png"
+                            Aspect="AspectFill"
+                            HeightRequest="70"
+                            WidthRequest="70"/>
+                        </Border>
+
+                        <!-- Texto Estudiante -->
+                        <Label Text="Estudiante"
+                        FontSize="24"
+                        FontAttributes="Bold"
+                        HorizontalTextAlignment="Center"
+                        TextColor="#6D9E6D"/>
+                        <Label Text="Aprende jugando"
+                            FontSize="13"
+                            FontAttributes="Bold"
+                            HorizontalTextAlignment="Center"
+                            TextColor="#6D9E6D"/>
+
+                        <!-- Botón Registrarse -->
+                        <Button Text="Aceder como Estudiante "
+                        FontSize="16"
+ BackgroundColor="#4F79FF"
+ TextColor="White"
+ FontAttributes="Bold"
+ CornerRadius="15"
+ HeightRequest="19"
+ WidthRequest="270"
+  HorizontalOptions="Center"
+                        Clicked="BtnRegistrarse"/>
+
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Separador "o" con borde naranja y redondo -->
+                <Border Grid.Row="2"
+        Stroke="#FFA500"
+        StrokeThickness="0"
+        StrokeShape="RoundRectangle 0"
+        Background="Transparent"
+        Padding="0"
+        HorizontalOptions="Center"
+        VerticalOptions="Center"
+        Margin="0,0,0,0" >
+                    <Label
+        Text="o"
+        FontSize="40"
+        HorizontalOptions="Center"
+        VerticalOptions="Center"
+        TextColor="Black"/>
+                </Border>
+
+                <!-- Sección Administrador -->
+                <Border Grid.Row="3"
+                 Background="#FFD494"
+                 Stroke="#B0C4DE"
+                 StrokeThickness="1"
+                 StrokeShape="RoundRectangle 20"
+                 Padding="20">
+                    <VerticalStackLayout Spacing="5" 
+                                     HorizontalOptions="Center">
+                        <!-- Imagen redondeada centrada -->
+                        <Border HeightRequest="70"
+                         WidthRequest="70"
+                         StrokeThickness="0"
+                         StrokeShape="RoundRectangle 40"
+                         Background="#EAEAEA"
+                         HorizontalOptions="Center">
+                            <Image Source="imagenpersona.png"
+                            Aspect="AspectFill"
+                            HeightRequest="70"
+                            WidthRequest="70"/>
+                        </Border>
+
+                        <!-- Texto Administrador -->
+                        <Label Text="Administrador"
+                        FontSize="24"
+                        FontAttributes="Bold"
+                        HorizontalTextAlignment="Center"
+                        TextColor="#B57243"/>
+
+                        <Label Text="Solo maestros, Tutores o Responsables institusionales"
+                           FontSize="13"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"
+                           TextColor="#A17B43"/>
+                        <!-- Botón Acceder como administrador con esquinas redondeadas -->
+                        <Button Text="Acceder como administrador"
+                        FontSize="16"
+                        BackgroundColor="#4F79FF"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="15"
+                        HeightRequest="19"
+                        WidthRequest="270"
+                         HorizontalOptions="Center"
+                         Clicked="BtnAdmin" />
+
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</ContentPage>
